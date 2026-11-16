@@ -9,7 +9,7 @@ Interface
 
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/lib/index.d.ts>`_
-  :emphasize-lines: 96,98,101,116,127
+  :emphasize-lines: 96,98,101,116,127,178
 
   import type { DataSource, LogStatus, WorkerAction } from "./squared";
 
@@ -188,6 +188,7 @@ Interface
       join(group: IWorkerGroup, label?: string): void;
       quit(): void;
       kill(count?: number): Promise<number>;
+      terminate(): Promise<PromiseSettledResult<number>[]>;
       lock(): void;
       isEmpty(): boolean;
       set min(value);
@@ -267,6 +268,12 @@ Interface
 Changelog
 =========
 
+.. versionadded:: 0.14.8
+
+  - *IWorkerChannel* :alt:`function` **terminate** for stopping all JavaScript execution in the spawned workers was created.
+
+.. note:: Backported: 0.13.13 / 0.12.19
+
 .. deprecated:: 0.14.7
 
   - *IClientDb* :alt:`function` **setQueryResult** | **getQueryResult** optional parameters are exclusively used as :target:`CacheOptions`.
@@ -319,7 +326,7 @@ Changelog
 
 .. versionchanged:: 0.12.0
 
-  - ``BREAKING`` Permission glob matchers **picomatch** | **minimatch** do not set any initial options other than :target:`nocase` for *Windows*.
+  - ``BREAKING`` Permission glob matchers **picomatch** | **minimatch** do not set any initial options other than :target:`nocase` on *Windows*.
   - *HostConstructor* :alt:`function` **kill** can be called without :target:`iv` when using a pre-encrypted :target:`username`.
   - *IPermission* :alt:`function` setters can be called with a boolean:
 
@@ -415,6 +422,20 @@ Settings
 
 Changelog
 ---------
+
+.. versionchanged:: 0.14.8
+
+  - *PermissionModule* folder access rights on *Windows* when filtered through **minimatch** enabled :target:`windowsPathsNoEscape` for these properties:
+
+    .. hlist::
+      :columns: 4
+
+      - disk_read
+      - disk_write
+      - unc_read
+      - unc_write
+
+.. note:: Backported: 0.13.13 / 0.12.19
 
 .. versionadded:: 0.12.0
 

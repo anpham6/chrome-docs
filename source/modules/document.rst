@@ -91,14 +91,14 @@ Changelog
 
 .. versionadded:: 0.14.1
 
-  - *IDocument* :alt:`function` **resolvePackageJSONExports** for using export specifiers from *package.json* was created.
+  - *IDocument* :alt:`function` **resolvePackageJSONExports** for using export specifiers declared in *package.json* was created.
 
 .. note:: NodeJS 22.14
 
 .. versionchanged:: 0.14.0
 
   - *IDocument* :alt:`property` accessor **imports** as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
-  - *IDocument* :alt:`function` parameter **imports** as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
+  - *IDocument* :alt:`function` **findSourceScope** | **findSourceRoot** argument :target:`imports` as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
 
     .. hlist::
       :columns: 4

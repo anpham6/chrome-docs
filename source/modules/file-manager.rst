@@ -190,7 +190,7 @@ Changelog
 
 .. versionchanged:: 0.14.1
 
- - *IRequest* :alt:`OpenOptions` property **headers** with an :target:`Authorization` request header is no longer cached without a :ref:`Cache-Control <references-mdn-cache-control>` response header.
+ - *IRequest* property **headers** as :alt:`OpenOptions` with an :target:`Authorization` request header is no longer cached without a :ref:`Cache-Control <references-mdn-cache-control>` response header.
 
 .. versionchanged:: 0.13.6
 

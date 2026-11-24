@@ -9,6 +9,7 @@ Interface
 
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/lib/index.d.ts>`_
+  :emphasize-lines: 158-161
 
   import type { ChecksumValue, DataSource, IncrementalMatch, TaskAction } from "./squared";
 
@@ -183,6 +184,10 @@ Interface
 
 Changelog
 =========
+
+.. versionadded:: 0.15.0
+
+  - *FileManagerConstructor* :alt:`function` **writeChecksum** | **verifyChecksum** option **threads** as :alt:`ChecksumOptions` was implemented.
 
 .. versionchanged:: 0.15.0
 

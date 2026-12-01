@@ -382,7 +382,7 @@
 <div class="versionadded">
 <p><span class="versionmodified added">Added in version 0.14.6: </span></p>
 <ul class="simple">
-<li><p><em>ClientDbConstructor</em> <em class="alt">function</em> <strong>keyForResult</strong> for creating cache keys with placeholders was created.</p></li>
+<li><p><em>ClientDbConstructor</em> <em class="alt">function</em> <strong>keyForResult</strong> for concatenating cache keys with placeholders was created.</p></li>
 <li><p><em>ClientDbConstructor</em> <em class="alt">property</em> <strong>STORE_RESULT_KEY_SEPARATOR</strong> for delimiting cache key items was created.</p></li>
 </ul>
 </div>
@@ -452,7 +452,7 @@
 <div class="versionchanged">
 <p><span class="versionmodified changed">Changed in version 0.12.0: </span></p>
 <ul>
-<li><p><code class="docutils literal notranslate"><span class="pre">BREAKING</span></code> Permission glob matchers <strong>picomatch</strong> | <strong>minimatch</strong> do not set any initial options other than <em class="target">nocase</em> for <em>Windows</em>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">BREAKING</span></code> Permission glob matchers <strong>picomatch</strong> | <strong>minimatch</strong> do not set any initial options other than <em class="target">nocase</em> on <em>Windows</em>.</p></li>
 <li><p><em>HostConstructor</em> <em class="alt">function</em> <strong>kill</strong> can be called without <em class="target">iv</em> when using a pre-encrypted <em class="target">username</em>.</p></li>
 <li><p><em>IPermission</em> <em class="alt">function</em> setters can be called with a boolean:</p>
 <table class="hlist"><tr><td><ul class="simple">
@@ -571,6 +571,30 @@
 </div>
 <section id="id1">
 <h3>Changelog<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<div class="versionchanged">
+<p><span class="versionmodified changed">Changed in version 0.14.8: </span></p>
+<ul>
+<li><p><em>PermissionModule</em> folder access rights on <em>Windows</em> when filtered through <strong>minimatch</strong> enabled <em class="target">windowsPathsNoEscape</em> for these properties:</p>
+<table class="hlist"><tr><td><ul class="simple">
+<li><p>disk_read</p></li>
+</ul>
+</td><td><ul class="simple">
+<li><p>disk_write</p></li>
+</ul>
+</td><td><ul class="simple">
+<li><p>unc_read</p></li>
+</ul>
+</td><td><ul class="simple">
+<li><p>unc_write</p></li>
+</ul>
+</td></tr></table>
+</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Backported: 0.13.13 / 0.12.19</p>
+</div>
 <div class="versionadded">
 <p><span class="versionmodified added">Added in version 0.12.0: </span></p>
 <ul class="simple">

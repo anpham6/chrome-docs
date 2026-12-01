@@ -113,6 +113,9 @@
 <span class="w">  </span><span class="nt">"document"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">    </span><span class="nt">"chrome"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">      </span><span class="nt">"handler"</span><span class="p">:</span><span class="w"> </span><span class="s2">"@pi-r/chrome"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"extensions"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="hll"><span class="w">        </span><span class="s2">"@pi-r/chrome/extensions/css/remove-unused"</span><span class="w"> </span><span class="c1">// Optional</span>
+</span><span class="w">      </span><span class="p">],</span>
 <span class="w">      </span><span class="nt">"eval"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
 <span class="w">        </span><span class="nt">"function"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span><span class="w"> </span><span class="c1">// Enable inline functions</span>
 <span class="w">        </span><span class="nt">"absolute"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"> </span><span class="c1">// Enable absolute paths to local files</span>
@@ -435,7 +438,7 @@
 <aside class="footnote-list brackets">
 <aside class="footnote brackets" id="id2" role="doc-footnote">
 <span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
-<p>this = NodeJS.process</p>
+<p>this = NodeJS.process (deprecated)</p>
 </aside>
 </aside>
 </section>

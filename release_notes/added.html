@@ -174,7 +174,7 @@ http_proxy</p></td>
 <td><p>DbDataSource property keyFor as Record&lt;string, string | undefined&gt; for additional configuration through settings was created.</p></td>
 </tr>
 <tr class="row-odd"><td><p>modules/core</p></td>
-<td><p>ClientDbConstructor function keyForResult for creating cache keys with placeholders was created.
+<td><p>ClientDbConstructor function keyForResult for concatenating cache keys with placeholders was created.
 
 ClientDbConstructor property STORE_RESULT_KEY_SEPARATOR for delimiting cache key items was created.</p></td>
 </tr>
@@ -596,7 +596,7 @@ interface CloneObjectOptions property structured for using the native structured
 </thead>
 <tbody>
 <tr class="row-even"><td><p>modules/module</p></td>
-<td><p>NodeModule group posix property strict for mixed pattern expressions with Windows was created.</p></td>
+<td><p>NodeModule group posix property strict for mixed pattern expressions on Windows was created.</p></td>
 </tr>
 <tr class="row-odd"><td><p>modules/types</p></td>
 <td><p>interface THRESHOLD property LOGGER_METER_INCREMENT was created.</p></td>
@@ -822,10 +822,10 @@ MongoDBDataSource property driverInfo for driver information (name/version/platf
 </thead>
 <tbody>
 <tr class="row-even"><td><p>cloud/aws</p></td>
-<td><p>DynamoDB method transactGet using TransactGetItemsInput was implemented.</p></td>
+<td><p>DynamoDB method transactGet as TransactGetItemsInput was implemented.</p></td>
 </tr>
 <tr class="row-odd"><td><p>cloud/aws-v3</p></td>
-<td><p>DynamoDB send method TransactGetCommand using TransactGetItemsCommandInput was implemented.</p></td>
+<td><p>DynamoDB send method TransactGetCommand as TransactGetItemsCommandInput was implemented.</p></td>
 </tr>
 <tr class="row-even"><td><p>cloud/azure</p></td>
 <td><p>AzureStorageCredential property defaultAzureOptions | clientOptions for blob client initialization was implemented.
@@ -1048,7 +1048,7 @@ updateProgress</p></td>
 </thead>
 <tbody>
 <tr class="row-even"><td><p>cloud/azure</p></td>
-<td><p>AzureStorageCredential property accountSas for URL authentication using SAS was implemented.</p></td>
+<td><p>AzureStorageCredential property accountSas for URL authentication as SAS was implemented.</p></td>
 </tr>
 <tr class="row-odd"><td><p>cloud/oci</p></td>
 <td><p>OCIDatabaseQuery property id for multiple keys as string[] was implemented.
@@ -1112,14 +1112,14 @@ none</p></td>
 </thead>
 <tbody>
 <tr class="row-even"><td><p>cloud/aws-v3</p></td>
-<td><p>DynamoDB PartiQL using ExecuteStatementCommand performing one SELECT statement is supported.
+<td><p>DynamoDB PartiQL as ExecuteStatementCommand performing one SELECT statement is supported.
 
-DynamoDB PartiQL using ExecuteStatementCommand performing one INSERT | DELETE | UPDATE statement without parameters is supported.</p></td>
+DynamoDB PartiQL as ExecuteStatementCommand performing one INSERT | DELETE | UPDATE statement without parameters is supported.</p></td>
 </tr>
 <tr class="row-odd"><td><p>cloud/gcp</p></td>
 <td><p>GCPStorage action download using createReadStream with chunkLimit was implemented.
 
-Firestore method findNearest as a VectorQuery and Query is supported.
+Firestore method findNearest as VectorQuery | Query is supported.
 
 Firestore property update supports using FieldValue&lt;”vector” | “arrayUnion” | “arrayRemove”&gt; methods.</p></td>
 </tr>
@@ -1200,69 +1200,69 @@ ConnectionOptions (NodeJS.tls) property ca with Amazon RDS CA 1 cert for host rd
 </thead>
 <tbody>
 <tr class="row-even"><td><p>cloud/aws</p></td>
-<td><p>CLOUD_UPLOAD_STREAM attribute in ICloudServiceClient was enabled.
+<td><p>ICloudServiceClient attribute CLOUD_UPLOAD_STREAM was enabled.
 
-CLOUD_UPLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_UPLOAD_CHUNK was enabled.
 
-chunkSize | chunkLimit in CloudStorageUpload were implemented.
+CloudStorageUpload properties chunkSize | chunkLimit were implemented.
 
-configBucket.tags using PutBucketTaggingRequest was implemented.
+PutBucketTaggingRequest group configBucket.tags feature was implemented.
 
-configBucket.cors using CORSConfiguration was implemented.
+CORSConfiguration group configBucket.cors feature was implemented.
 
-configBucket.lifecycle using LifecycleConfiguration was implemented.</p></td>
+LifecycleConfiguration group configBucket.lifecycle feature was implemented.</p></td>
 </tr>
 <tr class="row-odd"><td><p>cloud/aws-v3</p></td>
-<td><p>CLOUD_UPLOAD_STREAM attribute in ICloudServiceClient was enabled.
+<td><p>ICloudServiceClient attribute CLOUD_UPLOAD_STREAM was enabled.
 
-CLOUD_UPLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_UPLOAD_CHUNK was enabled.
 
-chunkSize | chunkLimit in CloudStorageUpload were implemented.
+CloudStorageUpload properties chunkSize | chunkLimit were implemented.
 
-configBucket.tags using PutBucketTaggingRequest was implemented.
+PutBucketTaggingRequest group configBucket.tags feature was implemented.
 
-configBucket.cors using CORSConfiguration was implemented.
+CORSConfiguration group configBucket.cors feature was implemented.
 
-configBucket.lifecycle using BucketLifecycleConfiguration was implemented.</p></td>
+BucketLifecycleConfiguration group configBucket.lifecycle feature was implemented.</p></td>
 </tr>
 <tr class="row-even"><td><p>cloud/azure</p></td>
-<td><p>CLOUD_UPLOAD_STREAM attribute in ICloudServiceClient was enabled.
+<td><p>ICloudServiceClient attribute CLOUD_UPLOAD_STREAM was enabled.
 
-CLOUD_UPLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_UPLOAD_CHUNK was enabled.
 
-CLOUD_DOWNLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_DOWNLOAD_CHUNK was enabled.
 
-chunkSize | chunkLimit in CloudStorageUpload were implemented.
+CloudStorageUpload properties chunkSize | chunkLimit were implemented.
 
-chunkSize | chunkLimit in CloudStorageDownload were implemented.</p></td>
+CloudStorageDownload properties chunkSize | chunkLimit were implemented.</p></td>
 </tr>
 <tr class="row-odd"><td><p>cloud/gcp</p></td>
-<td><p>CLOUD_UPLOAD_STREAM attribute in ICloudServiceClient was enabled.
+<td><p>ICloudServiceClient attribute CLOUD_UPLOAD_STREAM was enabled.
 
-CLOUD_UPLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_UPLOAD_CHUNK was enabled.
 
-CLOUD_DOWNLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_DOWNLOAD_CHUNK was enabled.
 
-chunkSize | chunkLimit in CloudStorageUpload were implemented.
+CloudStorageUpload properties chunkSize | chunkLimit were implemented.
 
-chunkSize | chunkLimit in CloudStorageDownload were implemented.
+CloudStorageDownload properties chunkSize | chunkLimit were implemented.
 
-GCPStorage configBucket.tags using Metadata was implemented.
+GCPStorage group configBucket.tags feature as Metadata was implemented.
 
-GCPStorage configBucket.cors using Cors was implemented.
+GCPStorage group configBucket.cors feature Cors was implemented.
 
-GCPStorage configBucket.lifecycle using LifecycleRule was implemented.
+GCPStorage group configBucket.lifecycle feature LifecycleRule was implemented.
 
 Firestore property update supports using FieldValue&lt;”delete” | “increment” | “serverTimestamp”&gt; methods.
 
 Firestore property update supports using property updateType enum values.</p></td>
 </tr>
 <tr class="row-even"><td><p>cloud/oci</p></td>
-<td><p>CLOUD_UPLOAD_STREAM attribute in ICloudServiceClient was enabled.
+<td><p>ICloudServiceClient attribute CLOUD_UPLOAD_STREAM was enabled.
 
-CLOUD_UPLOAD_CHUNK attribute in ICloudServiceClient was enabled.
+ICloudServiceClient attribute CLOUD_UPLOAD_CHUNK was enabled.
 
-configBucket.tags using PutBucketTaggingRequest was implemented.</p></td>
+PutBucketTaggingRequest group configBucket.tags feature was implemented.</p></td>
 </tr>
 <tr class="row-odd"><td><p>document/data</p></td>
 <td><p>DataSource property ignoreCoerce was created.</p></td>

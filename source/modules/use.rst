@@ -38,9 +38,9 @@ file-type
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/use/file-type.d.ts>`_
 
-  import type { FileTypeFormat, FileTypeResult } from ".";
+  import type { FileTypeResult } from ".";
 
-  function send(data: FileTypeFormat): Promise<FileTypeResult | undefined>;
+  function send(data: string | Buffer | Uint8Array | ArrayBuffer | Readable | Blob): Promise<FileTypeResult | undefined>;
 
 form-data
 ---------

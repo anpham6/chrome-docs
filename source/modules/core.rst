@@ -9,7 +9,7 @@ Interface
 
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/lib/index.d.ts>`_
-  :emphasize-lines: 30-31
+  :emphasize-lines: 30-31,64
 
   import type { DataSource, LogStatus, WorkerAction } from "./squared";
 
@@ -189,6 +189,7 @@ Interface
       join(group: IWorkerGroup, label?: string): void;
       quit(): void;
       kill(count?: number): Promise<number>;
+      terminate(): Promise<PromiseSettledResult<number>[]>;
       lock(): void;
       isEmpty(): boolean;
       set min(value);
@@ -271,6 +272,16 @@ Changelog
 .. versionadded:: 0.15.0
 
   - *IHost* :alt:`function` **registerAbort** for creating custom error classes was created.
+
+.. versionchanged:: 0.15.0
+
+  - ``BREAKING`` *HostConstructor* :alt:`function` **parseIp** depends on package :doc:`@e-mc/use <use>` or equivalent method.
+
+.. versionadded:: 0.14.8
+
+  - *IWorkerChannel* :alt:`function` **terminate** for stopping all JavaScript execution in the spawned workers was created.
+
+.. note:: Backported: 0.13.13 / 0.12.19
 
 .. deprecated:: 0.14.7
 

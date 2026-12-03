@@ -9,7 +9,7 @@ Interface
 
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/lib/index.d.ts>`_
-  :emphasize-lines: 34-37,39-42,180,203,207,209-213,224
+  :emphasize-lines: 34-37,39-42,180,184,203,207,209-213,222,224
 
   import type { LogStatus } from "./squared";
 
@@ -280,7 +280,9 @@ Changelog
 .. versionchanged:: 0.15.0
 
   - ``BREAKING`` *ModuleConstructor* :alt:`function` **copyDir** does not traverse **dot** directories without :target:`dotDir` as :alt:`CopyDirOptions` set to :target:`true`.
+  - ``BREAKING`` *ModuleConstructor* :alt:`function` **resolveMime** depends on package :doc:`@e-mc/use <use>` or equivalent method.
   - *IModule* :alt:`function` **readFile** | **writeFile** non-synchronous variations implemented the :target:`Abortable` interface.
+  - *ModuleConstructor* :alt:`function` **readHash** property :target:`minStreamSize` as :alt:`ReadHashOptions` set to :target:`Infinity` will always read data in chunks to reduce memory usage.
   - *ModuleConstructor* :alt:`function` **globDir** when called without a **src** argument will default to the :target:`current working directory` as :alt:`process.cwd()`.
   - *ModuleConstructor* :alt:`function` **globDir** when called without a **pattern** argument will default to :target:`all files` as :alt:`**/*`.
   - *ModuleConstructor* :alt:`function` **initCpuUsage** first argument :target:`target` as :alt:`IModule` was modified to :alt:`object | symbol`.
@@ -473,6 +475,7 @@ Settings
 
 .. code-block::
   :caption: `View JSON <https://www.unpkg.com/squared-express/dist/squared.json>`_
+  :emphasize-lines: 166
 
   import type { BackgroundColor, ForegroundColor, LogMessageOptions, LogTypeValue, LoggerProgress, LoggerStatus } from "./logger";
   import type { LoggerProcessSettings } from "./settings";
@@ -639,6 +642,7 @@ Settings
       cloud?: boolean | LoggerColor;
       db?: boolean | LoggerColor;
       user?: boolean | LoggerColor;
+      custom?: boolean | LoggerColor;
       time_elapsed?: boolean | LoggerColor;
       time_process?: boolean | LoggerColor;
       exec?: boolean | LoggerColor;
@@ -650,6 +654,10 @@ Settings
 
 Changelog
 ---------
+
+.. versionadded:: 0.15.0
+
+  - *LoggerModule* property **custom** for client defined abort conditions was created.
 
 .. versionadded:: 0.14.7
 

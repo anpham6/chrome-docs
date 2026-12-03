@@ -7,7 +7,7 @@ Interface
 
 .. code-block:: typescript
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/index.d.ts>`_
-  :emphasize-lines: 41,43,61
+  :emphasize-lines: 41,43,62
 
   import type { LogArguments } from "./lib/logger";
   import type { ErrorCode, HighResolutionTime } from "./lib/node";
@@ -66,6 +66,7 @@ Interface
   function coerceObject(data: unknown, cache: boolean): unknown;
   function coerceObject(data: unknown, parseString?: (...args: [string]) => unknown, cache?: boolean): unknown;
   function getEncoding(value: unknown, fallback?: BufferEncoding): BufferEncoding;
+  function getAlgorithm(value: unknown, fallback: string): string;
   function getAlgorithm(value: unknown, fallback?: string): string | undefined;
   function encryptUTF8(algorithm: CipherGCMTypes, key: BinaryLike, iv: BinaryLike, data: string, encoding?: BufferEncoding): string | undefined;
   function decryptUTF8(algorithm: CipherGCMTypes, key: BinaryLike, iv: BinaryLike, data: string, encoding?: BufferEncoding): string | undefined;

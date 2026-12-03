@@ -9,6 +9,7 @@ Interface
 
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/lib/index.d.ts>`_
+  :emphasize-lines: 29
 
   import type { DataSource, ViewEngine } from "./squared";
 
@@ -89,16 +90,20 @@ Interface
 Changelog
 =========
 
+.. versionchanged:: 0.15.0
+
+  - ``BREAKING`` *IDocument* :alt:`function` **tryParse** when :target:`format` is not ``JSON`` depends on package :doc:`@e-mc/use <use>` or equivalent method.
+
 .. versionadded:: 0.14.1
 
-  - *IDocument* :alt:`function` **resolvePackageJSONExports** for using export specifiers from *package.json* was created.
+  - *IDocument* :alt:`function` **resolvePackageJSONExports** for using export specifiers declared in *package.json* was created.
 
 .. note:: NodeJS 22.14
 
 .. versionchanged:: 0.14.0
 
   - *IDocument* :alt:`property` accessor **imports** as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
-  - *IDocument* :alt:`function` parameter **imports** as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
+  - *IDocument* :alt:`function` **findSourceScope** | **findSourceRoot** argument :target:`imports` as :alt:`Record<string, string | undefined>` was changed to :target:`ImportModule`:
 
     .. hlist::
       :columns: 4

@@ -16,7 +16,7 @@ Interface
   import type { IHost } from "./index";
   import type { IAbortComponent, IPermission } from "./core";
   import type { ExecCommand, LogArguments, LogComponent, LogDate, LogFailOptions, LogMessageOptions, LogOptions, LogProcessOptions, LogTime, LogType, LogValue, LoggerFormat, StatusType } from "./logger";
-  import type { AsHashOptions, CheckSemVerOptions, CopyDirOptions, CopyDirResult, CopyFileOptions, CreateDirOptions, DeleteFileOptions, DirectoryActionType, FileActionType, GetTempDirOptions, GlobOptions, GlobDirOptions, GlobFindOptions, MoveFileOptions, ParseFunctionOptions, PermissionOptions, ProtocolType, ReadBufferOptions, ReadFileCallback, ReadFileOptions, ReadHashOptions, ReadTextOptions, RemoveDirOptions, RemoveDirBaseOptions, WriteFileOptions } from "./module";
+  import type { AbortAction, AsHashOptions, CheckSemVerOptions, CopyDirOptions, CopyDirResult, CopyFileOptions, CreateDirOptions, DeleteFileOptions, DirectoryActionType, FileActionType, GetTempDirOptions, GlobOptions, GlobDirOptions, GlobFindOptions, MoveFileOptions, ParseFunctionOptions, PermissionOptions, ProtocolType, ReadBufferOptions, ReadFileCallback, ReadFileOptions, ReadHashOptions, ReadTextOptions, RemoveDirOptions, RemoveDirBaseOptions, WriteFileOptions } from "./module";
   import type { ErrorCode, Settings } from "./node";
   import type { LoggerFormatSettings } from "./settings";
 
@@ -232,7 +232,7 @@ Interface
       readText(value: string | URL, options?: ReadTextOptions): Promise<string> | string;
       readBuffer(value: string | URL, cache: boolean): Buffer | null;
       readBuffer(value: string | URL, options?: ReadBufferOptions): Promise<Buffer | null> | Buffer | null;
-      resolveMime(data: string | Buffer | Uint8Array | ArrayBuffer | Readable | Blob): Promise<FileTypeResult | undefined>;
+      resolveMime(data: string | Buffer | Uint8Array | ArrayBuffer | Readable | ReadableStream | Blob, options?: AbortAction): Promise<FileTypeResult | undefined>;
       lookupMime(value: string, extension?: boolean): string;
       initCpuUsage(target?: object | symbol, thread?: boolean): CpuUsage;
       getPackageVersion(name: string | [string, string], options?: PackageVersionOptions): string;

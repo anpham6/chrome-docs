@@ -383,8 +383,8 @@ The hash key ``**/example*\\.html`` will only match either 1 and 2 or 3 and 4.
 
 .. attention:: Escaping **RegExp** special characters :alt:`(e.g. `-|{}()[]^$+\*?.)` is required except when using key match.
 
-Example usage
--------------
+.. rubric:: Example usage
+  :heading-level: 4
 
 The order of precedence when using :target:`inherit` is resolved through the asset command property :ref:`mergeType <document-miscellaneous-merge-conflicts>`.
 
@@ -416,8 +416,8 @@ The order of precedence when using :target:`inherit` is resolved through the ass
 
 .. tip:: The filename ``sqd.config`` is configurable using **settings.outputConfigName**.
 
-Example data source
--------------------
+.. rubric:: Example data source
+  :heading-level: 4
 
 There is no difference when using :doc:`data sources <document/data>` for writing an HTML page and for configuring the output properties.
 

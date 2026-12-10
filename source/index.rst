@@ -45,13 +45,13 @@ NodeJS Support
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
-    - `0.14.7 <https://github.com/anpham6/e-mc/releases/tag/v0.14.7>`_
+    - `0.14.8 <https://github.com/anpham6/e-mc/releases/tag/v0.14.8>`_
   * - LTS
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
     - `0.15.0 <https://github.com/anpham6/e-mc/releases/tag/v0.15.0>`_
-    - `0.14.7 <https://github.com/anpham6/e-mc/releases/tag/v0.14.7>`_
+    - `0.14.8 <https://github.com/anpham6/e-mc/releases/tag/v0.14.8>`_
 
 License
 =======

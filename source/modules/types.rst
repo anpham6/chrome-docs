@@ -7,7 +7,7 @@ Interface
 
 .. code-block:: typescript
   :caption: `View Source <https://www.unpkg.com/@e-mc/types/index.d.ts>`_
-  :emphasize-lines: 41,43,62
+  :emphasize-lines: 41,43,58,63
 
   import type { LogArguments } from "./lib/logger";
   import type { ErrorCode, HighResolutionTime } from "./lib/node";
@@ -66,6 +66,7 @@ Interface
   function coerceObject(data: unknown, cache: boolean): unknown;
   function coerceObject(data: unknown, parseString?: (...args: [string]) => unknown, cache?: boolean): unknown;
   function getEncoding(value: unknown, fallback?: BufferEncoding): BufferEncoding;
+  function getAlgorithm(value: `${string}-${string}`): [string, string] | undefined;
   function getAlgorithm(value: unknown, fallback: string): string;
   function getAlgorithm(value: unknown, fallback?: string): string | undefined;
   function encryptUTF8(algorithm: CipherGCMTypes, key: BinaryLike, iv: BinaryLike, data: string, encoding?: BufferEncoding): string | undefined;
@@ -235,6 +236,9 @@ Changelog
 .. versionchanged:: 0.15.0
 
   - :alt:`function` **hashKey** argument :target:`encoding` as :alt:`BinaryToTextEncoding` was changed to :target:`BufferEncoding`.
+  - :alt:`function` **getAlgorithm** will parse :abbr:`Subresource Integrity (SRI)` values into :alt:`[string, string]`.
+
+.. note:: Algorithm type **ripemd-160** was renamed :target:`ripemd160` which are aliases for ``ripemd``.
 
 .. deprecated:: 0.15.0
 

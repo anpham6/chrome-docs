@@ -152,58 +152,82 @@ Method aliases [#]_
   :width: 600px
   :widths: 25 8 25 8 25 8
 
-  * - autocrop
+  * - affine
+    - **af**
+    - autocrop
     - **au**
     - background
     - **bg**
+  * - bilateral
+    - **bi**
     - blit
     - **bt**
-  * - blur
+    - blur
     - **bl**
+  * - border
+    - **bo**
+    - boxShadow
+    - **bs**
     - brightness
     - **br**
-    - circle
+  * - circle
     - **ci**
-  * - color
+    - close
+    - **cs**
+    - color
     - **co**
-    - composite [#]_
+  * - composite [#]_
     - **cp**
     - contain [#]_
     - **ct**
-  * - contrast
+    - contrast
     - **cn**
-    - convolute
+  * - convolute
     - **cl**
     - convolution
     - **cu**
-  * - cover
+    - cover
     - **cv**
-    - crop
+  * - crop
     - **cr**
+    - dilate
+    - **di**
     - displace
     - **dp**
   * - dither
     - **dt**
-    - fade
+    - erode
+    - **er**
+    - exposure
+    - **ex**
+  * - fade
     - **fa**
     - fisheye
     - **fe**
-  * - flip
+    - flip
     - **fl**
-    - gaussian
+  * - gaussian
     - **ga**
-    - greyscale
+    - gradientMap
+    - **gm**
+    - grain
+    - **gn**
+  * - greyscale
     - **gr**
-  * - invert
+    - invert
     - **in**
     - mask
     - **ma**
+  * - median
+    - **me**
     - normalize
     - **no**
-  * - opacity
+    - opacity
     - **op**
-    - opaque
+  * - opaque
     - **oq**
+    - open
+    - **op**
     - pixelate
     - **px**
   * - posterize
@@ -216,14 +240,26 @@ Method aliases [#]_
     - **re**
     - rotate
     - **ro**
-    - scale
+    - roundCorners
+    - **rc**
+  * - scale
     - **sc**
-  * - scaleToFit
+    - scaleToFit
     - **sf**
     - sepia
     - **se**
+  * - sharpen
+    - **sh**
+    - skew
+    - **sk**
     - threshold
     - **th**
+  * - vibrance
+    - **vi**
+    -
+    -
+    -
+    -
 
 data-chrome-commands
 ====================
@@ -259,6 +295,31 @@ Transformations are given a *UUID* filename except when ":lower:`@`" or ":lower:
 @pi-r/jimp
 ==========
 
+.. versionadded:: 0.14.0
+
+  - *NPM* package **jimp** was upgraded to **2.3.0**.
+  - *Jimp* plugin methods with shortname aliases:
+
+    .. hlist::
+      :columns: 4
+
+      - affine
+      - bilateral
+      - border
+      - boxShadow
+      - close
+      - dilate
+      - erode
+      - exposure
+      - gradientMap
+      - grain
+      - median
+      - open
+      - roundCorners
+      - sharpen
+      - skew
+      - vibrance
+
 .. versionadded:: 0.13.1
 
   - Initial release for animated WebP extension ``pi-r-jimp-node-webpmux``.
@@ -267,7 +328,7 @@ Transformations are given a *UUID* filename except when ":lower:`@`" or ":lower:
 
   - *NPM* package **jimp** was upgraded to **1.6.0**.
   - *ImageModule* settings **jimp.options** for MIME-based decode and encode optimizations was implemented.
-  - Workers for native Jimp commands was implemented. [#]_
+  - Workers for native *Jimp* commands was implemented. [#]_
   - *ImageModule* settings **jimp.worker** for available threads was implemented.
   - *NPM* binaries for **WebP** :alt:`(ESM)` are supported.  
   - *Jimp* plugin method **print** supports built-in fonts as :alt:`string` using these names:

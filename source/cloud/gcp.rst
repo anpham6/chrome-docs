@@ -196,7 +196,9 @@ Example usage
         "chunkLimit": 5, // Same as "concurrencyLimit"
         "options": {
           "concurrencyLimit": 5
-        }
+        },
+
+        "outHeaders": null // gcp.File based (not transaction)
         /* Same as interface - gcp.download + firebase.getDownloadURL */
       }
     }]
@@ -312,7 +314,7 @@ Firestore
       "update": {
         "key1": "__delete__", // FieldValue.delete()
         "key2": "__increment__", // FieldValue.increment(1)
-        "key2": "__increment<number>__", // FieldValue.increment(number)
+        "key2": "__increment<number>__", // minimum | maximum - FieldValue.increment(number)
         "key3": "__serverTimestamp__", // FieldValue.serverTimestamp()
         "key4": "__vector<1, 2, 3>__", // FieldValue.vector([1, 2, 3])
         "key4": "__arrayUnion<a, b, c>__", // FieldValue.arrayUnion("a", "b", "c")
@@ -690,6 +692,10 @@ Realtime Database
 
 @pi-r/gcp
 =========
+
+.. versionadded:: 0.14.0
+
+  - *NPM* package **@google-cloud/storage** was upgraded from *8.4* to :target:`9.0`.
 
 .. versionadded:: 0.13.0
 

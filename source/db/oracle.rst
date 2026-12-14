@@ -20,7 +20,10 @@ Interface
       options?: ExecuteOptions;
   }
 
-  interface OracleCredential extends ServerAuth, ConnectionAttributes, PoolAttributes, InitialiseOptions {/* Empty */}
+  interface OracleCredential extends ServerAuth, ConnectionAttributes, PoolAttributes, InitialiseOptions {
+      tokenAuthConfigOci?: unknown;
+      tokenAuthConfigAzure?: unknown;
+  }
 
 Pool
 ----
@@ -162,6 +165,10 @@ Thick Mode
 
 @pi-r/oracle
 ============
+
+.. versionadded:: 0.14.0
+
+  - *NPM* package **oracledb** was upgraded from *7.0* to :target:`26.1` with a :alt:`NodeJS 18.12` requirement.
 
 .. versionadded:: 0.13.0
 

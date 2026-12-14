@@ -80,6 +80,10 @@ Interface
 Changelog
 =========
 
+.. versionadded:: 0.13.0
+
+  - *AssetCommand* sub-property **dataSource.source** with value as :alt:`sqlite` was implemented.
+
 .. versionadded:: 0.12.0
 
   - *AssetCommand* property **worker** for images and fonts was created.

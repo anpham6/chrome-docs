@@ -176,7 +176,7 @@ Example usage
 
       "update": {/* Record<string, any> */},
       "updateType": 0, // SODA.replaceOne (append)
-      "updateType": 1, // SODA.insertOneAndGet
+      "updateType": 1, // SODA.insertOne
       "updateType": 2, // SODA.replaceOne
       "id": "1", // Same as item being retrieved
       "id": ["1", "2"] // Only first one is updated
@@ -186,6 +186,11 @@ Example usage
         {/* Record<string, any> */},
         {/* Record<string, any> */}
       ],
+      /* OR */
+      "update": {
+        "_id": "123" // Client-assigned "key"
+      },
+      "updateType": 1,
       /* OR */
       "update": {/* Record<string, any> */},
       "updateType": 3 // SODA.insertOne

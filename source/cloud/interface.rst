@@ -40,6 +40,7 @@ Interface
   }
 
 .. code-block:: typescript
+  :emphasize-lines: 66
 
   import type { CopyObjectAction } from "../types/cloud";
 
@@ -106,10 +107,17 @@ Interface
       options?: unknown;
       deleteObject?: unknown;
       waitStatus?: boolean;
+      outHeaders?: unknown;
   }
 
 Changelog
 =========
+
+.. versionadded:: 0.15.0
+
+  - *CloudStorageDownload* property **outHeaders** for the transactional *HTTP* headers was implemented.
+
+.. important:: Headers are retrieved only when ``outHeaders`` is initialized to any falsey value.
 
 .. versionadded:: 0.14.0
 

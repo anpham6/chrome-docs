@@ -116,6 +116,14 @@ Example usage
 @pi-r/atlas
 ===========
 
+.. versionadded:: 0.14.0
+
+  - *NPM* package **mongodb** was upgraded from *7.10* to :target:`8.0` with a :alt:`NodeJS 22.24` requirement.
+
+.. versionremoved:: 0.14.0
+
+  - *AtlasDatabaseQuery* property **timeoutMS** is no longer supported by **MongoClient**.
+
 .. versionadded:: 0.12.0
 
   - *AtlasDatabaseQuery* property **withFields** for use with projections was created.

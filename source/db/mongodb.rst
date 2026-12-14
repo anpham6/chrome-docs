@@ -185,6 +185,10 @@ Example usage
 @pi-r/mongodb
 =============
 
+.. versionremoved:: 0.14.0
+
+  - *MongoDBDataSource* property **timeoutMS** is no longer supported by **MongoClient**.
+
 .. versionadded:: 0.12.0
 
   - *MongoDBDataSource* property **withFields** for use with projections was created.

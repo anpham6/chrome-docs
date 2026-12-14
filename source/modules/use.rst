@@ -50,9 +50,9 @@ form-data
 .. code-block::
   :caption: `View Source <https://www.unpkg.com/@e-mc/use/form-data.d.ts>`_
 
-  import type { FormDataExtras, FormDataResult } from ".";
-
   import type { PostFileParts } from "@e-mc/types/lib/request";
+
+  import type { FormDataExtras, FormDataResult } from ".";
 
   function send(form: FormData | null, parts: PostFileParts, extras: FormDataExtras): Promise<FormDataResult>;
 

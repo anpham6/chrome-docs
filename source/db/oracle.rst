@@ -163,6 +163,10 @@ Thick Mode
 @pi-r/oracle
 ============
 
+.. versionadded:: 0.14.0
+
+  - *NPM* package **oracledb** was upgraded from *7.0* to :target:`26.1` with a :alt:`NodeJS 18.12` requirement.
+
 .. versionadded:: 0.13.0
 
   - *NPM* package **oracledb** was upgraded from *6.10* to :target:`7.0` with a :alt:`NodeJS 14.17` requirement.
